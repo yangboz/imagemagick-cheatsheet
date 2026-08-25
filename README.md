@@ -1,3 +1,5 @@
+
+
 # ImageMagick Cheat Sheet
 
 **Want to improve this cheat sheet? See the [Contributing](#contributing) section!**
@@ -453,7 +455,7 @@ find ./ -type f -name '*.svg' | xargs -I{} sed -i_old -n -e 's/polygon fill="non
 ### Limit Output Filesize
 
 ```bash
-mogrify -define jpeg:extent=5100kb *.png
+mogrify -define jpeg:extent=5100kb *.jpg
 ```
 
 ### Create Mosaic of Images
